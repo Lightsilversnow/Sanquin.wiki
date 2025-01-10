@@ -1,8 +1,8 @@
-# Wat is de Sanquin web applicatie?
+# Wat is het concept voor Sanquin?
 tekst
 
-# Waarvoor dient de web applicatie?
+# Waarvoor dient het concept?
 tekst
 
-# Welk probleem lost de web applicatie op?
+# Welk probleem lost het concept op?
 tekst
