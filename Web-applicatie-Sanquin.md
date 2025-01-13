@@ -25,6 +25,6 @@ De aanmeldstappenpagina laat de gebruikers stap voor stap door het aanmeldproces
 ![image](https://github.com/user-attachments/assets/728c3e74-2087-409c-8654-f8671d821f9b)
 
 # Social media concept delen
-Hoewel dit onderdeel niet in de webapplicatie zelf is opgenomen, is het wel belangrijk voor het concept. Zodra een gebruiker zich heeft aangemeld als bloeddonor en de online vragenlijst heeft ingevuld, kan dit gedeeld worden op social media. Generatie Z is namelijk zeer actief op social media en deelt graag hun prestaties. Ze kunnen elkaar ook aanmoedigen om samen te gaan doneren, wat het bereik van de campagne vergroot. DGebruikers kunnen zelf kiezen welke template ze gebruiken, en de afbeelding kan worden aangepast naar een persoonlijke foto, waardoor het bericht meer eigen wordt.
+Hoewel dit onderdeel niet in de webapplicatie zelf is opgenomen, is het wel belangrijk voor het concept. Zodra een gebruiker zich heeft aangemeld als bloeddonor en de online vragenlijst heeft ingevuld, kan dit gedeeld worden op social media. Generatie Z is namelijk zeer actief op social media en deelt graag hun prestaties. Ze kunnen elkaar ook aanmoedigen om samen te gaan doneren, wat het bereik van de campagne vergroot. De gebruikers kunnen zelf kiezen welke template ze gebruiken, en de afbeelding kan worden aangepast naar een persoonlijke foto, waardoor het bericht meer eigen wordt.
 
 ![image](https://github.com/user-attachments/assets/8b638bc6-2c41-443c-ba62-4fca7de8ed59)
